@@ -1,0 +1,5 @@
+{
+  "name": "Krishna MatchTracker",
+  "description": "A professional cricket scoring application with a configurable rules engine, featuring customizable wide rules, detailed player statistics, and a full scorecard interface.",
+  "requestFramePermissions": []
+}
